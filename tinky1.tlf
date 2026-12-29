@@ -1,0 +1,118 @@
+tlf2a$ 1 1 14 -1 13 0 0 1
+tinky1 - one terminal row, four octant pixels high.
+Alphabet and listed punctuation supplied by the user; octant shapes preserved.
+Uppercase and lowercase share the supplied A-Z alphabet.
+Glyphs are shifted onto the pixel grid with at least one blank column at right.
+Full-width layout is the default (Old_Layout -1, Full_Layout 0).
+Use the default layout or -W to retain the designed pixel spacing.
+Blank terminal cells are hardblanks, including the padding after quote symbols.
+Word space is two terminal cells. Digits and remaining ASCII symbols added.
+Historical German slots use A/O/U/a/o/u/B; unknown characters use ?.
+Requires a terminal font with Unicode octants and legacy computing symbols.
+Original alphabet: ▐𜶧▐𜷗▐𜶮▐𜵚▐𜶶▐𜴌▐𜷎▐𜶛𜵲𜷂▗𜷕▐𜶔▐▂▐𜶘𜶘▐𜴜▌𜷂▌𜵨𜴍𜷂𜷀▐𜶋𜵺𜷎𜺫𜵊▐𜷕𜴡𜵛▐𜷕𜷕𜶑𜶔𜵺𜷙𜵲𜷆
+Original punctuation, in order: 𜰣 𜹐 𜴺 𜺫𜴺 𜶷𜴹 𜴘𜴧 𜶤𜴉 🯧𜴶 𜵚 ▐𜴶 𜷖 𜴁𜴀 𜺠 𜷋 𜴶 𜺠𜵅 𜵑𜴁 𜺫𜴜𜺣 ▐ 𜴄
+Punctuation order: double quote, single quote, ! ? = - + ( ) [ ] ^ . , : ; / backslash | ~.
+$$@@
+𜴺@@
+𜰣$@@
+𜶪𜶪🯦@@
+𜷙𜵨$@@
+𜵒𜵶$@@
+𜷅𜶅$@@
+𜹐$@@
+𜶆$@@
+𜵚$@@
+𜴑𜴊@@
+𜶤𜴉@@
+𜷋$@@
+𜴧𜴉@@
+𜺣@@
+𜵑𜴁$@@
+𜷂▌@@
+𜷖𜺣@@
+𜷎𜴺@@
+𜶶▌@@
+𜴬▌@@
+𜶺𜵅@@
+𜷈𜵈@@
+𜶒▘@@
+𜷊▌@@
+𜴮▌@@
+𜴶@@
+𜷍$@@
+𜶈𜺨@@
+𜶷𜴹@@
+𜵹𜴉@@
+𜵻$@@
+𜷂𜶺$@@
+𜵨▌@@
+𜷈𜵈@@
+𜷂𜴶@@
+𜷂🯦@@
+𜷂𜴺@@
+𜵨𜺨@@
+𜷂𜵅@@
+𜵏▌@@
+𜷖𜴶@@
+𜶻▌@@
+𜵏𜵅@@
+𜷀𜺣@@
+𜵊𜵊▌@@
+𜵏𜶦$@@
+𜷂▌@@
+𜵨𜴍@@
+𜷂𜷀$@@
+𜵨𜴺@@
+𜶲𜵅@@
+𜶘𜺨@@
+𜷀▌@@
+𜶅𜴍@@
+𜷀𜷀▌@@
+𜵌𜵅@@
+𜶸▌@@
+𜷎𜴺@@
+𜷂$@@
+𜴄𜶀$@@
+𜷖$@@
+𜴁𜴀@@
+▂𜺣@@
+𜴄$@@
+𜵨▌@@
+𜷈𜵈@@
+𜷂𜴶@@
+𜷂🯦@@
+𜷂𜴺@@
+𜵨𜺨@@
+𜷂𜵅@@
+𜵏▌@@
+𜷖𜴶@@
+𜶻▌@@
+𜵏𜵅@@
+𜷀𜺣@@
+𜵊𜵊▌@@
+𜵏𜶦$@@
+𜷂▌@@
+𜵨𜴍@@
+𜷂𜷀$@@
+𜵨𜴺@@
+𜶲𜵅@@
+𜶘𜺨@@
+𜷀▌@@
+𜶅𜴍@@
+𜷀𜷀▌@@
+𜵌𜵅@@
+𜶸▌@@
+𜷎𜴺@@
+𜶦𜴶@@
+▌@@
+𜷖𜴉@@
+𜴄$@@
+𜵨▌@@
+𜷂▌@@
+𜷀▌@@
+𜵨▌@@
+𜷂▌@@
+𜷀▌@@
+𜷈𜵈@@
+0  Missing character: question-mark fallback
+𜵻$@@
